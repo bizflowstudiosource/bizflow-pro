@@ -1,0 +1,13 @@
+BIZFLOW PRO — CUSTOMER LICENSE TEMPLATE
+
+This file is a starter template and is not legal advice. Have a qualified lawyer adapt it to your business, jurisdiction, and distribution model before taking payment.
+
+1. Grant. After full payment, the seller grants the purchaser a perpetual, non-exclusive, non-transferable license to use one purchased copy of BizFlow Pro for the plan and scope stated at checkout.
+2. Restrictions. The purchaser may not resell, sublicense, publish, or redistribute the software source code or license key unless a separate written agreement permits it.
+3. Updates and support. Lifetime access does not automatically promise lifetime updates, hosting, maintenance, or support. The seller must state the exact policy at purchase.
+4. No warranty. To the maximum extent permitted by applicable law, the software is provided as-is. Mandatory consumer rights are not excluded.
+5. Refunds and disputes. The seller must publish a clear refund and dispute policy before checkout.
+6. Privacy. The seller must explain what order and payment metadata is collected and how long it is retained.
+7. Governing law. Specify applicable governing law and dispute venue before launch.
+
+The seller must replace this template with a complete, reviewed agreement before commercial sale.
